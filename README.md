@@ -1,5 +1,7 @@
-![hiviewer](https://socialify.git.ci/965962591/hiviewer_rs_release/image?custom_language=Rust&language=1&name=1&theme=Auto)
 
+![hiviewer](https://socialify.git.ci/965962591/hiviewer_rs_release/image?custom_language=Rust&language=1&name=1&theme=Auto)
+[![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Rust](https://img.shields.io/badge/Rust-1.100.1-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org/)
 ![Downloads](https://img.shields.io/github/downloads/965962591/hiviewer_rs_release/total?label=downloads)
 ![version](https://img.shields.io/github/release/965962591/hiviewer_rs_release.svg)
 ![Platform](https://img.shields.io/badge/platform-Windows%7C%20macOS-lightgrey)
